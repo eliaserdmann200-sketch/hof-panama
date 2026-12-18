@@ -1,5 +1,5 @@
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Arial Rounded MT Bold',Arial,sans-serif}
-body{background:#fffaf0;color:#333;overflow-x:hidden}
+body{background:#fffaf0;color:#333;overflow-x:hidden;min-height:100dvh;display:flex;flex-direction:column}
 img{max-width:100%;height:auto;border-radius:18px;border:6px solid #fff;box-shadow:0 6px 18px #0003;transform:rotate(-2deg)}
 header{background:#6fcf8e;color:#17351f;padding:18px;text-align:center;border-radius:0 0 45% 45%/0 0 35px 35px}
 header b{font-size:26px;letter-spacing:1px}
@@ -21,7 +21,7 @@ p{font-size:18px;line-height:1.6;margin-bottom:14px}
 .badge{display:inline-block;background:#fff3c4;color:#2e9e57;padding:10px 16px;border-radius:14px;font-weight:bold;transform:rotate(-2deg)}
 .price{display:inline-block;border:4px solid #f6d365;border-radius:50px;padding:14px 22px;font-weight:bold;font-size:20px;background:#fff}
 .btn{display:inline-block;background:#ff8a65;color:#fff;padding:15px 26px;border-radius:40px;text-decoration:none;font-weight:bold;font-size:18px;box-shadow:0 5px 0 #e56b45}
-footer{background:#6fcf8e;color:#17351f;text-align:center;padding:34px 20px;line-height:1.6;border-radius:45% 45% 0 0/35px 35px 0 0;margin-top:40px}
+footer{background:#6fcf8e;color:#17351f;text-align:center;padding:34px 20px;line-height:1.6;border-radius:45% 45% 0 0/35px 35px 0 0;margin-top:auto;width:100%}
 @media(max-width:600px){
   .cards{grid-template-columns:1fr;padding:16px}
   main{padding:28px 16px}

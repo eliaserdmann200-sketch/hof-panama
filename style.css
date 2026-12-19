@@ -1,12 +1,14 @@
-body{margin:0;font-family:Arial,sans-serif;background:#fdf6e3;color:#333;line-height:1.5}
-header{background:#6a994e;color:white;text-align:center;padding:20px 10px}
-header b{font-size:28px}
-nav a{color:white;text-decoration:none;margin:0 8px;font-weight:bold}
-nav a.active{text-decoration:underline}
-main{max-width:800px;margin:auto;padding:20px}
-h1{text-align:center;color:#386641}
-h2{color:#386641}
-.box{background:white;border:2px solid #a7c957;border-radius:16px;padding:20px;margin:20px 0;text-align:center}
-.box img{width:100%;max-width:400px;border-radius:16px}
-.box p,.box li{text-align:left}
-footer{background:#6a994e;color:white;text-align:center;padding:20px;margin-top:30px}
+@@ -6,6 +6,8 @@ header b{font-size:26px;letter-spacing:1px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}
+nav a{background:#fffaf0;color:#2e7d32;text-decoration:none;font-weight:bold;font-size:14px;padding:8px 13px;border-radius:30px}
+nav a:hover{background:#ff8a65;color:#fff}
+nav a.active{background:#ff8a65;color:#fff;font-size:19px;padding:11px 18px;transform:rotate(-2deg) scale(1.08)}
+.blatt{width:20px;height:20px;vertical-align:middle}
+.hero{text-align:center;padding:50px 20px 30px;width:100%}
+.hero h1,main h1{color:#ff8a65;font-size:clamp(40px,9vw,72px);line-height:1;text-transform:uppercase}
+.hero p{font-size:clamp(17px,3vw,22px);margin:18px auto;max-width:700px;line-height:1.5}
+@@ -28,4 +30,3 @@ footer{background:#6fcf8e;color:#17351f;text-align:center;padding:34px 20px;line
+  .btn{width:100%;text-align:center}
+  .card{transform:none}
+}
+.blatt{width:20px;height:20px;vertical-align:middle}
